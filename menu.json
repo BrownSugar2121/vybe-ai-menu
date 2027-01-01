@@ -1,115 +1,11 @@
 [
   {
-    "name": "Strawberry Grail 3.5g Indica Dried Flower",
-    "price": "$32.99",
-    "thc": "THC: 29.3%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/cheers-cannabis-246693/indica-flower/strawberry-grail-35g-indica-dried-flower-2072596/"
-  },
-  {
-    "name": "Crab Cakes 1g Sativa Dried Flower",
-    "price": "$10.49",
-    "thc": "THC: 37.3%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/skosha-246750/sativa-flower/crab-cakes-1g-sativa-dried-flower-2072613/"
-  },
-  {
-    "name": "Bush League Sour Kush Milled Flower 7g Indica Dried Flower",
-    "price": "$27.99",
-    "thc": "THC: 30.0%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/indica-milled/bush-league-sour-kush-milled-flower-7g-indica-dried-flower-2072407/"
-  },
-  {
-    "name": "GMO Cookies 28g Indica Dried Flower",
-    "price": "$113.49",
-    "thc": "THC: 29.1%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-246736/indica-flower/gmo-cookies-28g-indica-dried-flower-2070384/"
-  },
-  {
-    "name": "Cuban Linx 3.5g Sativa Dried Flower",
-    "price": "$22.99",
-    "thc": "THC: 29.8%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/tribal-246703/sativa-flower/cuban-linx-35g-sativa-dried-flower-2071562/"
-  },
-  {
-    "name": "Kush Cookies 28g Indica Dried Flower",
-    "price": "$113.99",
-    "thc": "THC: 28.9%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/3saints-246777/indica-flower/kush-cookies-28g-indica-dried-flower-2072510/"
-  },
-  {
-    "name": "Premium CBD Flower 3.5g Dried Flower",
-    "price": "$13.99",
-    "thc": "THC: 7.0%",
-    "cbd": "CBD: 15.1%",
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/wholehemp-246729/cbd-flower/premium-cbd-flower-35g-dried-flower-2071730/"
-  },
-  {
-    "name": "GMO Cookies 3.5g Indica Dried Flower",
-    "price": "$21.49",
-    "thc": "THC: 29.1%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-246736/indica-flower/gmo-cookies-35g-indica-dried-flower-2071457/"
-  },
-  {
     "name": "Strawberry n' Mintz 3.5g Dried Flower",
     "price": "$25.99",
     "thc": "THC: 32.0%",
     "cbd": "CBD: 10.0%",
     "in_stock": true,
     "url": "https://sparklecannabis.ca/menu/burlington/products/mtl-cannabis-246745/sativa-flower/strawberry-n-mintz-35g-dried-flower-2070410/"
-  },
-  {
-    "name": "Jean Guy 3.5g Sativa",
-    "price": "$17.99",
-    "thc": "THC: 27.1%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/good-supply-246678/sativa-flower/jean-guy-35g-sativa-2071123/"
-  },
-  {
-    "name": "Cherry Bomb 3.5g Sativa Dried Flower",
-    "price": "$22.49",
-    "thc": "THC: 25.0%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/jonny-chronic-246659/sativa-flower/cherry-bomb-35g-sativa-dried-flower-2071762/"
-  },
-  {
-    "name": "Pink Kush 3.5g Indica Dried Flower",
-    "price": "$22.79",
-    "thc": "THC: 27.0%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/pure-sunfarms-246700/indica-flower/pink-kush-35g-indica-dried-flower-2072243/"
-  },
-  {
-    "name": "Cherry Blossom CBD Flower 3.5g Dried Flower - Sparkle",
-    "price": "$17.99",
-    "thc": "THC: 7.0%",
-    "cbd": "CBD: 15.1%",
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/wholehemp-246729/cbd-flower/cherry-blossom-cbd-flower-35g-dried-flower-2070680/"
-  },
-  {
-    "name": "GMO Cookies 7g Indica Dried Flower",
-    "price": "$38.99",
-    "thc": "THC: 29.1%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-246736/indica-flower/gmo-cookies-7g-indica-dried-flower-2072226/"
   },
   {
     "name": "Kush Cookies 3.5g Indica Dried Flower",
@@ -120,12 +16,100 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/3saints-246777/indica-flower/kush-cookies-35g-indica-dried-flower-2072093/"
   },
   {
+    "name": "GMO Cookies 7g Indica Dried Flower",
+    "price": "$38.99",
+    "thc": "THC: 29.1%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-246736/indica-flower/gmo-cookies-7g-indica-dried-flower-2072226/"
+  },
+  {
+    "name": "Wes' Coast Kush 3.5g Dried Flower",
+    "price": "$31.99",
+    "thc": "THC: 28.0 - 34.0%",
+    "cbd": "CBD: 10.0%",
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/mtl-cannabis-246745/indica-flower/wes-coast-kush-35g-dried-flower-3142378/"
+  },
+  {
     "name": "Jean Guy 28g Dried Flower",
     "price": "$93.99",
     "thc": "THC: 28.1%",
     "cbd": null,
     "in_stock": true,
     "url": "https://sparklecannabis.ca/menu/burlington/products/good-supply-246678/sativa-flower/jean-guy-28g-dried-flower-2071478/"
+  },
+  {
+    "name": "Strawberry Grail 3.5g Indica Dried Flower",
+    "price": "$32.99",
+    "thc": "THC: 29.3%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/cheers-cannabis-246693/indica-flower/strawberry-grail-35g-indica-dried-flower-2072596/"
+  },
+  {
+    "name": "Cuban Linx 3.5g Sativa Dried Flower",
+    "price": "$22.99",
+    "thc": "THC: 29.8%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/tribal-246703/sativa-flower/cuban-linx-35g-sativa-dried-flower-2071562/"
+  },
+  {
+    "name": "Premium CBD Flower 3.5g Dried Flower",
+    "price": "$13.99",
+    "thc": "THC: 7.0%",
+    "cbd": "CBD: 15.1%",
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/wholehemp-246729/cbd-flower/premium-cbd-flower-35g-dried-flower-2071730/"
+  },
+  {
+    "name": "Bush League Sour Kush Milled Flower 7g Indica Dried Flower",
+    "price": "$27.99",
+    "thc": "THC: 30.0%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/indica-milled/bush-league-sour-kush-milled-flower-7g-indica-dried-flower-2072407/"
+  },
+  {
+    "name": "Chunk Dawg 3.5g Dried Flower",
+    "price": "$37.99",
+    "thc": "THC: 31.5%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/terp-town-246809/indica-flower/chunk-dawg-35g-dried-flower-2072459/"
+  },
+  {
+    "name": "Cherry Bomb 3.5g Sativa Dried Flower",
+    "price": "$22.49",
+    "thc": "THC: 25.0%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/jonny-chronic-246659/sativa-flower/cherry-bomb-35g-sativa-dried-flower-2071762/"
+  },
+  {
+    "name": "GMO Cookies 28g Indica Dried Flower",
+    "price": "$113.49",
+    "thc": "THC: 29.1%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-246736/indica-flower/gmo-cookies-28g-indica-dried-flower-2070384/"
+  },
+  {
+    "name": "Cherry Blossom CBD Flower 3.5g Dried Flower - Sparkle",
+    "price": "$17.99",
+    "thc": "THC: 7.0%",
+    "cbd": "CBD: 15.1%",
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/wholehemp-246729/cbd-flower/cherry-blossom-cbd-flower-35g-dried-flower-2070680/"
+  },
+  {
+    "name": "Jean Guy 3.5g Sativa",
+    "price": "$17.99",
+    "thc": "THC: 27.1%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/good-supply-246678/sativa-flower/jean-guy-35g-sativa-2071123/"
   },
   {
     "name": "Amsterdam Sativa 28g Dried Flower",
@@ -144,84 +128,36 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/shred-246658/indica-milled/funk-master-7g-indica-dried-flower-2070942/"
   },
   {
-    "name": "Chunk Dawg 3.5g Dried Flower",
-    "price": "$37.99",
-    "thc": "THC: 31.5%",
+    "name": "Kush Cookies 28g Indica Dried Flower",
+    "price": "$113.99",
+    "thc": "THC: 28.9%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/terp-town-246809/indica-flower/chunk-dawg-35g-dried-flower-2072459/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/3saints-246777/indica-flower/kush-cookies-28g-indica-dried-flower-2072510/"
   },
   {
-    "name": "Wes' Coast Kush 3.5g Dried Flower",
-    "price": "$31.99",
-    "thc": "THC: 28.0 - 34.0%",
-    "cbd": "CBD: 10.0%",
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/mtl-cannabis-246745/indica-flower/wes-coast-kush-35g-dried-flower-3142378/"
-  },
-  {
-    "name": "Jungle Heat Disposable Vape 1g Disposable Pens - Sparkle",
-    "price": "$35.99",
-    "thc": "THC: 71.5%",
+    "name": "Pink Kush 3.5g Indica Dried Flower",
+    "price": "$22.79",
+    "thc": "THC: 27.0%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/1spliff-vapes-592557/sativa-disposable-vapes/jungle-heat-disposable-vape-1g-disposable-pens-6168155/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/pure-sunfarms-246700/indica-flower/pink-kush-35g-indica-dried-flower-2072243/"
   },
   {
-    "name": "3:2:1 K.O. Vape - Blue Widow 510 Thread Cartridge 1g Hybrid",
-    "price": "$26.99",
-    "thc": "THC: 16.0 - 16.0%",
-    "cbd": "CBD: 48.0 - 48.0%",
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/ko-by-nightnight-406914/hybrid-vapes/321-ko-vape-blue-widow-510-thread-cartridge-1g-hybrid-510-thread-cartridges-4132590/"
-  },
-  {
-    "name": "Sticky Pineapple All-In-One Vape 0.95g Hybrid Disposable",
-    "price": "$38.99",
-    "thc": "THC: 98.0%",
+    "name": "GMO Cookies 3.5g Indica Dried Flower",
+    "price": "$21.49",
+    "thc": "THC: 29.1%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/hybrid-disposable-vapes/sticky-pineapple-all-in-one-vape-095g-hybrid-disposable-pens-7049999/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-246736/indica-flower/gmo-cookies-35g-indica-dried-flower-2071457/"
   },
   {
-    "name": "ZKTLZ Pure Live Resin All in One Box Cart 1g Disposable Pens",
-    "price": "$36.99",
-    "thc": "THC: 76.8%",
-    "cbd": "CBD: 10.0%",
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/vortex-246648/sativa-disposable-vapes/zktlz-pure-live-resin-all-in-one-box-cart-1g-disposable-pens-3376925/"
-  },
-  {
-    "name": "Blueberry Kush 510 Thread Cartridge 1g 510 Thread Cartridges",
-    "price": "$28.99",
-    "thc": "THC: 90.0%",
+    "name": "Crab Cakes 1g Sativa Dried Flower",
+    "price": "$10.49",
+    "thc": "THC: 37.3%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/jonny-chronic-246659/indica-vapes/blueberry-kush-510-thread-cartridge-1g-510-thread-cartridges-5685371/"
-  },
-  {
-    "name": "Gas Face Cured Resin AIO 1g Hybrid Disposable Pens - Sparkle",
-    "price": "$39.99",
-    "thc": "THC: 77.1%",
-    "cbd": "CBD: 0.1 - 1.0%",
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/sixty-seven-sins-406912/hybrid-disposable-vapes/gas-face-cured-resin-aio-1g-hybrid-disposable-pens-8297457/"
-  },
-  {
-    "name": "Kush Mint 510 Hybrid .45g",
-    "price": "$21.99",
-    "thc": "THC: 94.0%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/hybrid-vapes/kush-mint-510-hybrid-45g-2070681/"
-  },
-  {
-    "name": "The Twizz - Liquid Diamond Blend 510 Thread Cartridge 1g",
-    "price": "$32.99",
-    "thc": "THC: 92.5%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/sticky-greens-246831/sativa-vapes/the-twizz-liquid-diamond-blend-510-thread-cartridge-1g-sativa-510-thread-cartridges-5321818/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/skosha-246750/sativa-flower/crab-cakes-1g-sativa-dried-flower-2072613/"
   },
   {
     "name": "Cuban Linx Live Resin 510 Thread Cartridge 1g 510 Thread",
@@ -232,12 +168,20 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/tribal-246703/sativa-vapes/cuban-linx-live-resin-510-thread-cartridge-1g-510-thread-cartridges-2072324/"
   },
   {
-    "name": "Hawaiian Snow AIO Live Resin Blend Vape 1g Disposable Pens",
-    "price": "$37.99",
-    "thc": "THC: 70.2%",
+    "name": "Pick Me Up Live Resin AIO Vape 1g Sativa Disposable Pens",
+    "price": "$38.99",
+    "thc": "THC: 85.0%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/1spliff-vapes-592557/sativa-disposable-vapes/hawaiian-snow-aio-live-resin-blend-vape-1g-disposable-pens-8222022/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/castle-rock-farms-520542/sativa-disposable-vapes/pick-me-up-live-resin-aio-vape-1g-sativa-disposable-pens-8491072/"
+  },
+  {
+    "name": "Gas Face Cured Resin AIO 1g Hybrid Disposable Pens - Sparkle",
+    "price": "$39.99",
+    "thc": "THC: 77.1%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/sixty-seven-sins-406912/hybrid-disposable-vapes/gas-face-cured-resin-aio-1g-hybrid-disposable-pens-8297457/"
   },
   {
     "name": "Red Hawaiian 510 Thread Cartridge 1g 510 Thread Cartridges",
@@ -248,12 +192,36 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/xplor-246753/sativa-vapes/red-hawaiian-510-thread-cartridge-1g-510-thread-cartridges-2072604/"
   },
   {
-    "name": "Kiwi Crush 510 Thread Cartridge 1g Sativa 510 Thread",
+    "name": "Pink Pennifer 0.4g Disposable Pens",
+    "price": "$19.99",
+    "thc": "THC: 97.0%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/jays-377948/sativa-disposable-vapes/pink-pennifer-04g-disposable-pens-8115813/"
+  },
+  {
+    "name": "Blueberry Kush 510 Thread Cartridge 1g 510 Thread Cartridges",
     "price": "$28.99",
     "thc": "THC: 90.0%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/platinum-336080/sativa-vapes/kiwi-crush-510-thread-cartridge-1g-sativa-510-thread-cartridges-6240770/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/jonny-chronic-246659/indica-vapes/blueberry-kush-510-thread-cartridge-1g-510-thread-cartridges-5685371/"
+  },
+  {
+    "name": "Forbidden Fruit Liquid Diamond Disposable Vape 0.95g Indica",
+    "price": "$33.99",
+    "thc": "THC: 98.4%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/fuego-red-717952/indica-disposable-vapes/forbidden-fruit-liquid-diamond-disposable-vape-095g-indica-disposable-pens-7766231/"
+  },
+  {
+    "name": "ZKTLZ Pure Live Resin All in One Box Cart 1g Disposable Pens",
+    "price": "$36.99",
+    "thc": "THC: 76.8%",
+    "cbd": "CBD: 10.0%",
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/vortex-246648/sativa-disposable-vapes/zktlz-pure-live-resin-all-in-one-box-cart-1g-disposable-pens-3376925/"
   },
   {
     "name": "Golden CRML Liquid Diamond 510 Thread Cartridge 0.95g 510",
@@ -280,28 +248,12 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/sticky-greens-246831/indica-disposable-vapes/fiji-zour-apple-dripbar-all-in-one-095g-indica-disposable-pens-8222027/"
   },
   {
-    "name": "Pink Pennifer 0.4g Disposable Pens",
-    "price": "$19.99",
-    "thc": "THC: 97.0%",
+    "name": "Jungle Heat Disposable Vape 1g Disposable Pens - Sparkle",
+    "price": "$35.99",
+    "thc": "THC: 71.5%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/jays-377948/sativa-disposable-vapes/pink-pennifer-04g-disposable-pens-8115813/"
-  },
-  {
-    "name": "Animal Sherbs Liquid Diamond Disposable Vape 0.95g Indica",
-    "price": "$33.99",
-    "thc": "THC: 96.6%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/fuego-red-717952/indica-disposable-vapes/animal-sherbs-liquid-diamond-disposable-vape-095g-indica-disposable-pens-8222030/"
-  },
-  {
-    "name": "Forbidden Fruit Liquid Diamond Disposable Vape 0.95g Indica",
-    "price": "$33.99",
-    "thc": "THC: 98.4%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/fuego-red-717952/indica-disposable-vapes/forbidden-fruit-liquid-diamond-disposable-vape-095g-indica-disposable-pens-7766231/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/1spliff-vapes-592557/sativa-disposable-vapes/jungle-heat-disposable-vape-1g-disposable-pens-6168155/"
   },
   {
     "name": "HELLA BUBBA. 510 Thread Cartridge 1g Hybrid 510 Thread",
@@ -320,12 +272,52 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/jonny-chronic-246659/indica-vapes/granddaddy-purple-liquid-diamonds-510-indica-thread-cartridge-1g-510-thread-cartridges-6235625/"
   },
   {
-    "name": "Banana OG Pre-Roll 10x0.35g Sativa Pre-Rolls - Sparkle",
-    "price": "$20.49",
-    "thc": "THC: 29.8%",
+    "name": "Kiwi Crush 510 Thread Cartridge 1g Sativa 510 Thread",
+    "price": "$28.99",
+    "thc": "THC: 90.0%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/sativa-pre-rolls/banana-og-pre-roll-10x035g-sativa-pre-rolls-2070896/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/platinum-336080/sativa-vapes/kiwi-crush-510-thread-cartridge-1g-sativa-510-thread-cartridges-6240770/"
+  },
+  {
+    "name": "The Twizz - Liquid Diamond Blend 510 Thread Cartridge 1g",
+    "price": "$32.99",
+    "thc": "THC: 92.5%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/sticky-greens-246831/sativa-vapes/the-twizz-liquid-diamond-blend-510-thread-cartridge-1g-sativa-510-thread-cartridges-5321818/"
+  },
+  {
+    "name": "Kush Mint 510 Hybrid .45g",
+    "price": "$21.99",
+    "thc": "THC: 94.0%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/hybrid-vapes/kush-mint-510-hybrid-45g-2070681/"
+  },
+  {
+    "name": "3:2:1 K.O. Vape - Blue Widow 510 Thread Cartridge 1g Hybrid",
+    "price": "$26.99",
+    "thc": "THC: 16.0 - 16.0%",
+    "cbd": "CBD: 48.0 - 48.0%",
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/ko-by-nightnight-406914/hybrid-vapes/321-ko-vape-blue-widow-510-thread-cartridge-1g-hybrid-510-thread-cartridges-4132590/"
+  },
+  {
+    "name": "Hawaiian Snow AIO Live Resin Blend Vape 1g Disposable Pens",
+    "price": "$37.99",
+    "thc": "THC: 70.2%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/1spliff-vapes-592557/sativa-disposable-vapes/hawaiian-snow-aio-live-resin-blend-vape-1g-disposable-pens-8222022/"
+  },
+  {
+    "name": "Animal Sherbs Liquid Diamond Disposable Vape 0.95g Indica",
+    "price": "$33.99",
+    "thc": "THC: 96.6%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/fuego-red-717952/indica-disposable-vapes/animal-sherbs-liquid-diamond-disposable-vape-095g-indica-disposable-pens-8222030/"
   },
   {
     "name": "Tropical Pocket Puffs Pre-Roll 4x0.5g Sativa Pre-Rolls",
@@ -336,20 +328,12 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/dime-bag-246962/sativa-pre-rolls/tropical-pocket-puffs-pre-roll-4x05g-sativa-pre-rolls-2295236/"
   },
   {
-    "name": "Heavy Hitter Flower & Lebanese Hash Pre-Roll 1g Hybrid Hash",
-    "price": "$14.99",
-    "thc": "THC: 32.8%",
+    "name": "Kush Cookies Pre-Roll 1x0.5g Pre-Rolls",
+    "price": "$4.99",
+    "thc": "THC: 29.8%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/1964-246894/infused-hybrid-pre-rolls/heavy-hitter-flower-lebanese-hash-pre-roll-1g-hybrid-hash-and-kief-2070988/"
-  },
-  {
-    "name": "Wedding Pie Pre-Roll 10x0.35g Indica Pre-Rolls - Sparkle",
-    "price": "$20.49",
-    "thc": "THC: 30.7%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/indica-pre-rolls/wedding-pie-pre-roll-10x035g-indica-pre-rolls-2071155/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/3saints-246777/indica-pre-rolls/kush-cookies-pre-roll-1x05g-pre-rolls-2070770/"
   },
   {
     "name": "Amherst Sour Diesel Pre-Rolls 10x0.5g Sativa Pre-Rolls",
@@ -360,68 +344,12 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/common-ground-246802/sativa-pre-rolls/amherst-sour-diesel-pre-rolls-10x05g-sativa-pre-rolls-2070337/"
   },
   {
-    "name": "Kush Cookies Pre-Roll 1x0.5g Pre-Rolls",
-    "price": "$4.99",
-    "thc": "THC: 29.8%",
+    "name": "Wedding Pie Pre-Roll 10x0.35g Indica Pre-Rolls - Sparkle",
+    "price": "$20.49",
+    "thc": "THC: 30.7%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/3saints-246777/indica-pre-rolls/kush-cookies-pre-roll-1x05g-pre-rolls-2070770/"
-  },
-  {
-    "name": "Animal Rntz Redees Hemp'd Pre-Roll 10x0.4g Pre-Rolls",
-    "price": "$21.99",
-    "thc": "THC: 32.7%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/redecan-246686/indica-pre-rolls/animal-rntz-redees-hempd-pre-roll-10x04g-pre-rolls-3271075/"
-  },
-  {
-    "name": "Crispy Cream Pre-Roll 1x0.5g Indica Pre-Rolls - Sparkle",
-    "price": "$4.67",
-    "thc": "THC: 30.1%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/true-fire-336101/indica-pre-rolls/crispy-cream-pre-roll-1x05g-indica-pre-rolls-3161559/"
-  },
-  {
-    "name": "Benny Blunto Pre-Rolls 3x0.5g Indica Pre-Rolls - Sparkle",
-    "price": "$21.49",
-    "thc": "THC: 30.2%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/the-loud-plug-246689/indica-pre-rolls/benny-blunto-pre-rolls-3x05g-indica-pre-rolls-2070446/"
-  },
-  {
-    "name": "Star Cab Cherry Chem Pre-Roll 4x1g Indica Pre-Rolls",
-    "price": "$18.99",
-    "thc": "THC: 24.4%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/double-js-246880/indica-pre-rolls/star-cab-cherry-chem-pre-roll-4x1g-indica-pre-rolls-2072121/"
-  },
-  {
-    "name": "Dutchy Blunt 1x1g Hybrid Pre-Rolls",
-    "price": "$6.99",
-    "thc": "THC: 28.5%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/hybrid-pre-rolls/dutchy-blunt-1x1g-hybrid-pre-rolls-3142155/"
-  },
-  {
-    "name": "Juicy Blunt 1x1g Sativa Pre-Rolls",
-    "price": "$6.99",
-    "thc": "THC: 31.9%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/sativa-pre-rolls/juicy-blunt-1x1g-sativa-pre-rolls-3142112/"
-  },
-  {
-    "name": "Cali Kush Pre-Roll 2x1g Indica Pre-Rolls",
-    "price": "$9.99",
-    "thc": "THC: 28.0%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/indica-pre-rolls/cali-kush-pre-roll-2x1g-indica-pre-rolls-2072306/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/indica-pre-rolls/wedding-pie-pre-roll-10x035g-indica-pre-rolls-2071155/"
   },
   {
     "name": "Zombie Kush Pre-Roll 1x1g Indica Pre-Rolls - Sparkle",
@@ -440,20 +368,20 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/thumbs-up-246681/indica-pre-rolls/indica-pre-roll-2x1g-pre-rolls-2072740/"
   },
   {
-    "name": "Strawberry N' Mintz Pre-Roll 3x0.5g Pre-Rolls - Sparkle",
-    "price": "$16.49",
-    "thc": "THC: 31.4%",
-    "cbd": "CBD: 10.0%",
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/mtl-cannabis-246745/sativa-pre-rolls/strawberry-n-mintz-pre-roll-3x05g-pre-rolls-2070704/"
-  },
-  {
-    "name": "Maui Wowie Pre-Roll 2x1g Sativa Pre-Rolls",
-    "price": "$9.99",
-    "thc": "THC: 28.0%",
+    "name": "Dutchy Blunt 1x1g Hybrid Pre-Rolls",
+    "price": "$6.99",
+    "thc": "THC: 28.5%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/sativa-pre-rolls/maui-wowie-pre-roll-2x1g-sativa-pre-rolls-2149824/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/hybrid-pre-rolls/dutchy-blunt-1x1g-hybrid-pre-rolls-3142155/"
+  },
+  {
+    "name": "Banana OG Pre-Roll 10x0.35g Sativa Pre-Rolls - Sparkle",
+    "price": "$20.49",
+    "thc": "THC: 29.8%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/back-forty-246650/sativa-pre-rolls/banana-og-pre-roll-10x035g-sativa-pre-rolls-2070896/"
   },
   {
     "name": "Diesel Pocket Puffs Pre-Roll 4x0.5g Indica Pre-Rolls",
@@ -464,12 +392,20 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/dime-bag-246962/indica-pre-rolls/diesel-pocket-puffs-pre-roll-4x05g-indica-pre-rolls-2070960/"
   },
   {
-    "name": "24K Gold Sativa Crushed Diamond Infused Pre-Roll 5x0.5g",
-    "price": "$32.99",
-    "thc": "THC: 40.0%",
+    "name": "Maui Wowie Pre-Roll 2x1g Sativa Pre-Rolls",
+    "price": "$9.99",
+    "thc": "THC: 28.0%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/debunk-246916/infused-sative-pre-rolls/24k-gold-sativa-crushed-diamond-infused-pre-roll-5x05g-resin-3142891/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/sativa-pre-rolls/maui-wowie-pre-roll-2x1g-sativa-pre-rolls-2149824/"
+  },
+  {
+    "name": "Animal Rntz Redees Hemp'd Pre-Roll 10x0.4g Pre-Rolls",
+    "price": "$21.99",
+    "thc": "THC: 26.6%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/redecan-246686/indica-pre-rolls/animal-rntz-redees-hempd-pre-roll-10x04g-pre-rolls-3271075/"
   },
   {
     "name": "Night Rider Indica Pre-Roll 2x1g Pre-Rolls - Sparkle",
@@ -480,84 +416,68 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/fuego-246646/indica-pre-rolls/night-rider-indica-pre-roll-2x1g-pre-rolls-2215239/"
   },
   {
-    "name": "Red Apple Peach MAX10 Party Pack 100 THC Gummies 10x1 Pack",
-    "price": "$18.49",
-    "thc": null,
+    "name": "Heavy Hitter Flower & Lebanese Hash Pre-Roll 1g Hybrid Hash",
+    "price": "$14.99",
+    "thc": "THC: 37.6%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/shredems-246756/gummies/red-apple-peach-max10-party-pack-100-thc-gummies-10x1-pack-soft-chews-6450595/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/1964-246894/infused-hybrid-pre-rolls/heavy-hitter-flower-lebanese-hash-pre-roll-1g-hybrid-hash-and-kief-2070988/"
   },
   {
-    "name": "Blackberry Lemonade 1:1:1 CBN/CBD/THC 5 Pack Soft Chews",
-    "price": "$4.79",
-    "thc": null,
-    "cbd": null,
+    "name": "Strawberry N' Mintz Pre-Roll 3x0.5g Pre-Rolls - Sparkle",
+    "price": "$16.49",
+    "thc": "THC: 31.4%",
+    "cbd": "CBD: 10.0%",
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/pearls-246774/gummies/blackberry-lemonade-111-cbncbdthc-5-pack-soft-chews-2072331/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/mtl-cannabis-246745/sativa-pre-rolls/strawberry-n-mintz-pre-roll-3x05g-pre-rolls-2070704/"
   },
   {
-    "name": "10X The Madness The Sour Purple One - Live Rosin Indica 10x1",
-    "price": "$22.25",
-    "thc": null,
+    "name": "Benny Blunto Pre-Rolls 3x0.5g Indica Pre-Rolls - Sparkle",
+    "price": "$21.49",
+    "thc": "THC: 30.2%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/10x-the-madness-the-sour-purple-one-live-rosin-indica-10x1-pack-soft-chews-7407628/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/the-loud-plug-246689/indica-pre-rolls/benny-blunto-pre-rolls-3x05g-indica-pre-rolls-2070446/"
   },
   {
-    "name": "THC Milk Chocolate Bar 1 Pack Chocolates",
-    "price": "$4.49",
-    "thc": null,
+    "name": "Star Cab Cherry Chem Pre-Roll 4x1g Indica Pre-Rolls",
+    "price": "$18.99",
+    "thc": "THC: 24.4%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/bhang-246676/chocolate/thc-milk-chocolate-bar-1-pack-chocolates-7561616/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/double-js-246880/indica-pre-rolls/star-cab-cherry-chem-pre-roll-4x1g-indica-pre-rolls-2072121/"
   },
   {
-    "name": "Hash Rosin Salted Caramel Stix - Milk Chocolate 1 Pack",
-    "price": "$8.25",
-    "thc": null,
+    "name": "Crispy Cream Pre-Roll 1x0.5g Indica Pre-Rolls - Sparkle",
+    "price": "$4.67",
+    "thc": "THC: 30.1%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/rosin-heads-246810/chocolate/hash-rosin-salted-caramel-stix-milk-chocolate-1-pack-chocolates-3872678/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/true-fire-336101/indica-pre-rolls/crispy-cream-pre-roll-1x05g-indica-pre-rolls-3161559/"
   },
   {
-    "name": "Blue Razzleberry 3:1 CBG/THC 5 Pack Soft Chews - Sparkle",
-    "price": "$4.79",
-    "thc": null,
+    "name": "24K Gold Sativa Crushed Diamond Infused Pre-Roll 5x0.5g",
+    "price": "$32.99",
+    "thc": "THC: 40.0%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/pearls-246774/gummies/blue-razzleberry-31-cbgthc-5-pack-soft-chews-2072563/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/debunk-246916/infused-sative-pre-rolls/24k-gold-sativa-crushed-diamond-infused-pre-roll-5x05g-resin-3142891/"
   },
   {
-    "name": "TenTen Stillwater 5:1 CBC:THC Live Rosin Gummy 1 Pack Soft",
-    "price": "$2.89",
-    "thc": "THC: 43.8%",
+    "name": "Cali Kush Pre-Roll 2x1g Indica Pre-Rolls",
+    "price": "$9.99",
+    "thc": "THC: 28.0%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/highxotic-288199/gummies/tenten-stillwater-51-cbcthc-live-rosin-gummy-1-pack-soft-chews-7857700/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/indica-pre-rolls/cali-kush-pre-roll-2x1g-indica-pre-rolls-2072306/"
   },
   {
-    "name": "CBD Bomb - The CBD Pectin Purple One 1 Pack Soft Chews",
-    "price": "$2.99",
-    "thc": null,
+    "name": "Juicy Blunt 1x1g Sativa Pre-Rolls",
+    "price": "$6.99",
+    "thc": "THC: 31.9%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/cbd-bomb-the-cbd-pectin-purple-one-1-pack-soft-chews-5594625/"
-  },
-  {
-    "name": "TenTen Morning Dew 5:1 CBG:THC Live Rosin Gummy 1 Pack Soft",
-    "price": "$2.89",
-    "thc": "THC: 43.8%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/highxotic-288199/gummies/tenten-morning-dew-51-cbgthc-live-rosin-gummy-1-pack-soft-chews-7857703/"
-  },
-  {
-    "name": "CBG Bomb - The CBG Red One 1 Pack Soft Chews - Sparkle",
-    "price": "$2.99",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/cbg-bomb-the-cbg-red-one-1-pack-soft-chews-5571836/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/piff-246847/sativa-pre-rolls/juicy-blunt-1x1g-sativa-pre-rolls-3142112/"
   },
   {
     "name": "Pomegranate 4:1 CBD/THC 5 Pack Soft Chews",
@@ -568,12 +488,100 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/pearls-246774/gummies/pomegranate-41-cbdthc-5-pack-soft-chews-2071118/"
   },
   {
+    "name": "THC+THCV Blue Raspberry Lemonade (Full Tilt) Gummies 5 Pack",
+    "price": "$4.79",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-feelz-246808/gummies/thcthcv-blue-raspberry-lemonade-full-tilt-gummies-5-pack-soft-chews-3142850/"
+  },
+  {
+    "name": "10X The Madness The Sour Purple One - Live Rosin Indica 10x1",
+    "price": "$22.25",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/10x-the-madness-the-sour-purple-one-live-rosin-indica-10x1-pack-soft-chews-7407628/"
+  },
+  {
+    "name": "THC Cookies and Cream White Chocolate 1 Pack Chocolates",
+    "price": "$4.49",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/bhang-246676/chocolate/thc-cookies-and-cream-white-chocolate-1-pack-chocolates-7230849/"
+  },
+  {
+    "name": "Sour Cherry Bliss 1:1:1 CBC/CBG/THC 5 Pack Soft Chews",
+    "price": "$4.79",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/pearls-by-grn-336037/gummies/sour-cherry-bliss-111-cbccbgthc-5-pack-soft-chews-6522731/"
+  },
+  {
+    "name": "10X the Madness: Ratio'd Cherry Blast 1:1:2 THC/CBD/CBC 10x1",
+    "price": "$18.99",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/10x-the-madness-ratiod-cherry-blast-112-thccbdcbc-10x1-pack-soft-chews-7932147/"
+  },
+  {
     "name": "Live Rosin Sour Blueberry Blue Dream 1 Pack Soft Chews",
     "price": "$3.49",
     "thc": null,
     "cbd": null,
     "in_stock": true,
     "url": "https://sparklecannabis.ca/menu/burlington/products/stikistix-621353/gummies/live-rosin-sour-blueberry-blue-dream-1-pack-soft-chews-6522725/"
+  },
+  {
+    "name": "Blackberry Lemonade 1:1:1 CBN/CBD/THC 5 Pack Soft Chews",
+    "price": "$4.79",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/pearls-246774/gummies/blackberry-lemonade-111-cbncbdthc-5-pack-soft-chews-2072331/"
+  },
+  {
+    "name": "Wild Berry Blaze Gummies 4 Pack Soft Chews - Sparkle",
+    "price": "$4.79",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/shredems-246756/gummies/wild-berry-blaze-gummies-4-pack-soft-chews-7209581/"
+  },
+  {
+    "name": "TenTen Stillwater 5:1 CBC:THC Live Rosin Gummy 1 Pack Soft",
+    "price": "$2.89",
+    "thc": "THC: 43.8%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/highxotic-288199/gummies/tenten-stillwater-51-cbcthc-live-rosin-gummy-1-pack-soft-chews-7857700/"
+  },
+  {
+    "name": "CBG Bomb - The CBG Red One 1 Pack Soft Chews - Sparkle",
+    "price": "$2.99",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/cbg-bomb-the-cbg-red-one-1-pack-soft-chews-5571836/"
+  },
+  {
+    "name": "Blue Razzleberry 3:1 CBG/THC 5 Pack Soft Chews - Sparkle",
+    "price": "$4.79",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/pearls-246774/gummies/blue-razzleberry-31-cbgthc-5-pack-soft-chews-2072563/"
+  },
+  {
+    "name": "Hash Rosin Salted Caramel Stix - Milk Chocolate 1 Pack",
+    "price": "$8.25",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/rosin-heads-246810/chocolate/hash-rosin-salted-caramel-stix-milk-chocolate-1-pack-chocolates-3872678/"
   },
   {
     "name": "10x the Madness: The Blue One Sativa 10x1 Pack Soft Chews",
@@ -584,20 +592,20 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/10x-the-madness-the-blue-one-sativa-10x1-pack-soft-chews-6700805/"
   },
   {
-    "name": "TenTen Caribbean Chill Live Rosin Gummy 1 Pack Soft Chews",
-    "price": "$2.89",
-    "thc": "THC: 43.8%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/highxotic-288199/gummies/tenten-caribbean-chill-live-rosin-gummy-1-pack-soft-chews-4587145/"
-  },
-  {
-    "name": "THC Cookies and Cream White Chocolate 1 Pack Chocolates",
-    "price": "$4.49",
+    "name": "Red Apple Peach MAX10 Party Pack 100 THC Gummies 10x1 Pack",
+    "price": "$18.49",
     "thc": null,
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/bhang-246676/chocolate/thc-cookies-and-cream-white-chocolate-1-pack-chocolates-7230849/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/shredems-246756/gummies/red-apple-peach-max10-party-pack-100-thc-gummies-10x1-pack-soft-chews-6450595/"
+  },
+  {
+    "name": "CBD Bomb - The CBD Pectin Purple One 1 Pack Soft Chews",
+    "price": "$2.99",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/no-future-254565/gummies/cbd-bomb-the-cbd-pectin-purple-one-1-pack-soft-chews-5594625/"
   },
   {
     "name": "Fully Blasted Strawberry Watermelon 1:1 CBG THC Gummy 1 Pack",
@@ -616,76 +624,20 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/vacay-246849/chocolate/chocolate-pb-cup-1-pack-chocolates-2072280/"
   },
   {
-    "name": "Wild Berry Blaze Gummies 4 Pack Soft Chews - Sparkle",
-    "price": "$4.79",
+    "name": "THC Milk Chocolate Bar 1 Pack Chocolates",
+    "price": "$4.49",
     "thc": null,
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/shredems-246756/gummies/wild-berry-blaze-gummies-4-pack-soft-chews-7209581/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/bhang-246676/chocolate/thc-milk-chocolate-bar-1-pack-chocolates-7561616/"
   },
   {
-    "name": "THC+THCV Blue Raspberry Lemonade (Full Tilt) Gummies 5 Pack",
-    "price": "$4.79",
-    "thc": null,
+    "name": "TenTen Morning Dew 5:1 CBG:THC Live Rosin Gummy 1 Pack Soft",
+    "price": "$2.89",
+    "thc": "THC: 43.8%",
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/spinach-feelz-246808/gummies/thcthcv-blue-raspberry-lemonade-full-tilt-gummies-5-pack-soft-chews-3142850/"
-  },
-  {
-    "name": "Sour Cherry Bliss 1:1:1 CBC/CBG/THC 5 Pack Soft Chews",
-    "price": "$4.79",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/pearls-by-grn-336037/gummies/sour-cherry-bliss-111-cbccbgthc-5-pack-soft-chews-6522731/"
-  },
-  {
-    "name": "Mollo 10 355ml Beverages",
-    "price": "$5.79",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/mollo-246732/beverages/mollo-10-355ml-beverages-2072659/"
-  },
-  {
-    "name": "Pineapple Express 355ml Beverages",
-    "price": "$6.49",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/phresh-246806/beverages/pineapple-express-355ml-beverages-2070642/"
-  },
-  {
-    "name": "Rosin Infused Lemon Black Tea 355ml Beverages - Sparkle",
-    "price": "$6.99",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/rosin-infused-lemon-black-tea-355ml-beverages-5716335/"
-  },
-  {
-    "name": "Cream Soda 355ml Beverages",
-    "price": "$6.49",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/xmg-246758/beverages/cream-soda-355ml-beverages-2072595/"
-  },
-  {
-    "name": "Lemon Black Tea & CBD 355ml Beverages",
-    "price": "$5.25",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/lemon-black-tea-cbd-355ml-beverages-3163883/"
-  },
-  {
-    "name": "Cream Soda Zero 355ml Beverages",
-    "price": "$6.49",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/xmg-zero-625663/beverages/cream-soda-zero-355ml-beverages-6565131/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/highxotic-288199/gummies/tenten-morning-dew-51-cbgthc-live-rosin-gummy-1-pack-soft-chews-7857703/"
   },
   {
     "name": "Rosin Infused Peach Black Tea 355ml Beverages - Sparkle",
@@ -696,12 +648,28 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/rosin-infused-peach-black-tea-355ml-beverages-6378497/"
   },
   {
-    "name": "Neon Rush Cali Blast 355ml Beverages",
-    "price": "$5.49",
-    "thc": "THC: 82.2%",
+    "name": "Zero Col. Ahhhhh 355ml Beverages",
+    "price": "$6.99",
+    "thc": null,
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/versus-246688/beverages/neon-rush-cali-blast-355ml-beverages-2071237/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/mry-jones-336062/beverages/zero-col-ahhhhh-355ml-beverages-4862721/"
+  },
+  {
+    "name": "Pineapple Express 355ml Beverages",
+    "price": "$6.49",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/phresh-246806/beverages/pineapple-express-355ml-beverages-2070642/"
+  },
+  {
+    "name": "Cream Soda Zero 355ml Beverages",
+    "price": "$6.49",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/xmg-zero-625663/beverages/cream-soda-zero-355ml-beverages-6565131/"
   },
   {
     "name": "Ray's Original Lemonade 355ml Beverages",
@@ -712,44 +680,20 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/rays-lemonade-246726/beverages/rays-original-lemonade-355ml-beverages-2070983/"
   },
   {
-    "name": "Zero Col. Ahhhhh 355ml Beverages",
-    "price": "$6.99",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/mry-jones-336062/beverages/zero-col-ahhhhh-355ml-beverages-4862721/"
-  },
-  {
-    "name": "Lemonade Iced Tea 355ml Beverages",
-    "price": "$5.49",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/lemonade-iced-tea-355ml-beverages-5685372/"
-  },
-  {
-    "name": "Mango Passionfruit CBD Sparkling Beverage 355ml Beverages",
-    "price": "$6.49",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/solei-246953/beverages/mango-passionfruit-cbd-sparkling-beverage-355ml-beverages-2185588/"
-  },
-  {
-    "name": "Neon Rush 355ml Beverages",
-    "price": "$5.99",
-    "thc": "THC: 82.2%",
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/versus-246688/beverages/neon-rush-355ml-beverages-2070311/"
-  },
-  {
     "name": "Blackberry Kush Sparkling Water 355ml Beverages - Sparkle",
     "price": "$5.79",
     "thc": null,
     "cbd": null,
     "in_stock": true,
     "url": "https://sparklecannabis.ca/menu/burlington/products/phresh-strains-336044/beverages/blackberry-kush-sparkling-water-355ml-beverages-3142726/"
+  },
+  {
+    "name": "Neon Rush Cali Blast 355ml Beverages",
+    "price": "$5.49",
+    "thc": "THC: 82.2%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/versus-246688/beverages/neon-rush-cali-blast-355ml-beverages-2071237/"
   },
   {
     "name": "Interstellar Live Rosin Cream Soda 355ml Beverages - Sparkle",
@@ -760,20 +704,52 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/astrolab-336035/beverages/interstellar-live-rosin-cream-soda-355ml-beverages-4638984/"
   },
   {
-    "name": "Poppin Peach Splash Zero 355ml Beverages",
-    "price": "$6.49",
-    "thc": null,
-    "cbd": null,
-    "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/frootyhooty-336098/beverages/poppin-peach-splash-zero-355ml-beverages-6522239/"
-  },
-  {
-    "name": "Lemon Black Tea 355ml Beverages",
+    "name": "Lemonade Iced Tea 355ml Beverages",
     "price": "$5.49",
     "thc": null,
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/lemon-black-tea-355ml-beverages-6378493/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/lemonade-iced-tea-355ml-beverages-5685372/"
+  },
+  {
+    "name": "Rosin Infused Lemon Black Tea 355ml Beverages - Sparkle",
+    "price": "$6.99",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/rosin-infused-lemon-black-tea-355ml-beverages-5716335/"
+  },
+  {
+    "name": "Lemon Black Tea & CBD 355ml Beverages",
+    "price": "$5.25",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/lemon-black-tea-cbd-355ml-beverages-3163883/"
+  },
+  {
+    "name": "Mollo 10 355ml Beverages",
+    "price": "$5.79",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/mollo-246732/beverages/mollo-10-355ml-beverages-2072659/"
+  },
+  {
+    "name": "Cream Soda 355ml Beverages",
+    "price": "$6.49",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/xmg-246758/beverages/cream-soda-355ml-beverages-2072595/"
+  },
+  {
+    "name": "Mango Passionfruit CBD Sparkling Beverage 355ml Beverages",
+    "price": "$6.49",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/solei-246953/beverages/mango-passionfruit-cbd-sparkling-beverage-355ml-beverages-2185588/"
   },
   {
     "name": "Dragonfruit Watermelon CBD Sparkling Beverage 355ml",
@@ -784,6 +760,22 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/solei-246953/beverages/dragonfruit-watermelon-cbd-sparkling-beverage-355ml-beverages-2185597/"
   },
   {
+    "name": "Apple Cider THC 2 Pack Beverages",
+    "price": "$10.99",
+    "thc": "THC: 7.65 - 10.0%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/suge-259734/beverages/apple-cider-thc-2-pack-beverages-2215383/"
+  },
+  {
+    "name": "Poppin Peach Splash Zero 355ml Beverages",
+    "price": "$6.49",
+    "thc": null,
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/frootyhooty-336098/beverages/poppin-peach-splash-zero-355ml-beverages-6522239/"
+  },
+  {
     "name": "Mango Peach 355ml Beverages",
     "price": "$5.99",
     "thc": null,
@@ -792,11 +784,19 @@
     "url": "https://sparklecannabis.ca/menu/burlington/products/phresh-246806/beverages/mango-peach-355ml-beverages-2071863/"
   },
   {
-    "name": "Apple Cider THC 2 Pack Beverages",
-    "price": "$10.99",
-    "thc": "THC: 7.65 - 10.0%",
+    "name": "Lemon Black Tea 355ml Beverages",
+    "price": "$5.49",
+    "thc": null,
     "cbd": null,
     "in_stock": true,
-    "url": "https://sparklecannabis.ca/menu/burlington/products/suge-259734/beverages/apple-cider-thc-2-pack-beverages-2215383/"
+    "url": "https://sparklecannabis.ca/menu/burlington/products/teapot-246877/beverages/lemon-black-tea-355ml-beverages-6378493/"
+  },
+  {
+    "name": "Neon Rush 355ml Beverages",
+    "price": "$5.99",
+    "thc": "THC: 82.2%",
+    "cbd": null,
+    "in_stock": true,
+    "url": "https://sparklecannabis.ca/menu/burlington/products/versus-246688/beverages/neon-rush-355ml-beverages-2070311/"
   }
 ]
